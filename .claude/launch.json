@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "clearflow-web",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [".claude/serve.js", "build/web", "8099"],
+      "port": 8099
+    }
+  ]
+}
